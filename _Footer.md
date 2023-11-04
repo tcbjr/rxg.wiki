@@ -1,1 +1,1 @@
-[rXg Support](https://support.rxg.ninja)
+[rXg Support](https://support.rgnets.com)
